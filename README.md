@@ -123,3 +123,4 @@ Yes, both controls appear as automatable parameters in supported DAWs, so you ca
 UAD, EMT, and Universal Audio are trademarks of their respective owners. Uad Emt 140 Plate Reverb is a Universal Audio product, and EMT is a registered mark of its holder.
 
 <!-- m:2eb84e8e1a -->
+
